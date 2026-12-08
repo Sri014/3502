@@ -2,9 +2,9 @@ IPTV PLAYLIST SOURCE REPORT
 ===========================
 
 Source: https://iptv-org.github.io/iptv/index.m3u
-Total Channels: 957
-Working Channels: 846
-Non-Working Channels: 111
+Total Channels: 954
+Working Channels: 834
+Non-Working Channels: 120
 Indian Sony + Star Working: 5
 
 WORKING CHANNELS
@@ -47,7 +47,6 @@ Bansal News 4
 Bharat AtoZ
 Bharat Samachar
 Bharat Samachar 2
-Bharat Samachar 3
 Bharat24
 Bharat24 2
 Bharat24 4
@@ -61,8 +60,8 @@ C-10
 Cnews Bharat
 CNN News 18
 CVR English
+CVR English 2
 CVR English 3
-CVR English 4
 DD Mizoram
 DNN 2
 DNN 3
@@ -82,13 +81,14 @@ HNN 24x7
 HNN 24x7 2
 Hornbill TV
 Hornbill TV 2
-Hornbill TV 4
+Hornbill TV 3
 IBC 24
 IBC 24 3
 IBC 24 4
 IN 24 News
 Ind 24 2
 India Ahead
+India Ahead 2
 India Daily Live
 India Daily Live 2
 India Daily Live 3
@@ -134,9 +134,9 @@ Mirror Now 3
 Nation News
 Naxatra News Hindi
 NDTV
+NDTV 2
 NDTV 3
 NDTV 4
-NDTV 5
 NDTV 24x7
 NDTV 24x7 2
 NDTV India
@@ -233,7 +233,7 @@ RT India
 RT India 2
 Sach Bedhadak
 Sadhna News Madhya Pradesh/Chhattisgarh
-Samachar Plus 24x7 2
+Samachar Plus 24x7
 Shubhsandesh TV
 Shubhsandesh TV 2
 Sudarshan News
@@ -322,7 +322,6 @@ Goldmines Bollywood 2
 Goldmines Movies
 Goldmines Movies 2
 Goldmines Movies 3
-Goldmines Movies 4
 Indywood TV
 Maha Movie
 Mahua Play
@@ -365,7 +364,6 @@ Balle Balle 7
 Balle Balle 8
 Balle Balle 9
 Boogle Bollywood
-CTV
 Epic Music
 Epic Music 3
 Epic Music 4
@@ -394,8 +392,7 @@ Star Sports Khel
 &TV
 Alright! TV
 Anjan TV
-Anjan TV 2
-Anjan TV 4
+Anjan TV 3
 Bollywood Masala
 Colors
 Colors MENA
@@ -425,16 +422,13 @@ Manoranjan TV 4
 MH One Dil Se 2
 MH One Dil Se 3
 Pasand TV
-Pasand TV 3
+Pasand TV 2
 Q TV 2
 Q TV 3
-Q TV 4
 Shemaroo TV
 Shemaroo TV 2
 Shemaroo TV 4
 Shemaroo TV 5
-Shemaroo TV 6
-Shemaroo TV 7
 Shemaroo Umang
 Shemaroo Umang 3
 Shemaroo Umang 4
@@ -442,7 +436,7 @@ Sony Entertainment Television
 SRK TV
 SRK TV 2
 Swastik Stories
-Unique TV 2
+Unique TV
 Zingabad
 Ayush Next Communication Network
 BVG
@@ -560,7 +554,6 @@ Jinvani Channel
 Jinvani Channel 3
 Kaumudy TV
 Kaumudy TV 2
-LLBN TV South Asia
 Mahotsav TV
 Mangalmay TV
 Mercy TV
@@ -575,7 +568,6 @@ Network 10 3
 Network 10 4
 Network 10 5
 Network 10 6
-Network 10 7
 Om Shanti
 Padharo SA
 Paras Gold 2
@@ -628,188 +620,184 @@ WeatherSpy
 Goldmines 2
 DD National HD
 DD Sports HD
+Epic Bharat
 DD Himachal Pradesh
 DD News HD
-First India News
-Epic Bharat
 Goldmines Action
 Epic Music
+First India News
 India News
 INH 24x7
 Khabrain Abhi Tak
 Maha Movie
 MH One Movies
 Music India
-News 1 India
 News 11
+News 1 India
 News Daily 24
 Peace of Mind TV
 Prarthana Bhawan TV
+Q TV
 Raftaar Media
+Samachar Plus 24x7
+Unique TV
 DD India
 Epic Bhojpuri
 Bharat Samachar
+Willow
+9X Jhakaas
+9X Tashan
 T Sports 7
-Willow Sports
 Cricket Gold
 Fox Sports 1
-9X Jhakaas
 Fox Sports News
-9X Tashan
-Aastha International
-Aastha HD
-Aastha Prime 1
-Aastha Bhajan
-Fox Sports HD
+Aaryaa TV
 7S Music
-TNT Sports (Argentina)
 Aadinath TV
-Aastha
+TNT Sports (Argentina)
+Fox Sports HD
 Apna Punjab TV (Canada)
-Anmol Cinema
-Awakening TV
-Anmol Cinema 2
+Aastha
+Aastha Bhajan
 Ayush TV
+Awakening TV
+Anmol Cinema
+Anmol Cinema 2
 All Time Movies
-Anand TV (India)
 Bollywood HD Russia
 Big Magic
-Aaryaa TV
-CVR Health
+Anand TV (India)
 Bhakti Play
-Bhakti Sagar
+CVR Health
 Bhakti Dhara
 DD Haryana
+Bhakti Sagar
 Dhool TV
 Darshan 24
-DNN
 ETV Music
-GurSikh Sabha TV (720p)
 Dhoom Music
+DNN
+GurSikh Sabha TV (720p)
 ETV Life
-Hyder TV
 History TV18 HD (1080p)
-India News Haryana
+Hyder TV
+ETV Beats
 India News Madhya Pradesh/Chhattisgarh
+India News Haryana
+INFAST
 India News Rajasthan
 India News Uttar Pradesh
-ETV Beats
 Isai Aruvi
-Ishwar Bhakti TV
-INFAST
-Janta TV
 InWonder
+Janta TV
 K News India
+Ishwar Bhakti TV
 Kappa TV
 Mh 1 Music
-Kanshi TV (720p)
-MTV (India)
 Mr Bean Animated
+Kanshi TV (720p)
 MH One Dil Se
-MTA7 Asia
+MTV (India)
 MH One Shraddha
 MTA2 Europe
+MTA7 Asia
+NDTV Good Times
 NE News
 News 24 MP & Chhattisgarh
-NDTV Good Times
+TNT Sports Premium ArgentinaHD
 News18 Delhi NCR JK
 News18 Punjab/Haryana/Himachal
 Pankh
 Paras Gold
 Peppers TV
-TNT Sports Premium ArgentinaHD
 PTC Chakde
 PTC Music
-Northeast Live
-Public Music
-Q TV
 Qello Concerts by Stingray
-News State Punjab Haryana Himachal
+Public Music
+Northeast Live
 Saam TV
+News State Punjab Haryana Himachal
 Public First
-Samachar Plus 24x7
 Sana Plus
 Star Bharat
+StarPlus
 Stingray Easy Listening
 Stingray Naturescape
 Stingray DJAZZ
-Stingray The Spa
-StarPlus
 Stingray Today's K-Pop
+Tabbar Hits
+Stingray The Spa
 TAG TV (1080p)
-STV Haryana News
 The Q India
-Tarang Music
-Trishul Broadcasting Network (720p)
+STV Haryana News
 Total TV Haryana
-TV 100 (India)
-TV2 (Malaysia)
-Utsav Bharat
 Utsav Plus
-Unique TV
-Vision Beats
+TV2 (Malaysia)
+Tarang Music
+TV 100 (India)
+Trishul Broadcasting Network (720p)
+Utsav Bharat
+Vaanavil TV
 Travelxp HD (1080p)
+Vision Beats
 Total Bhakti
 Zee Action
-Tabbar Hits
-Tunes 6
-Vaanavil TV
-Zee Delhi NCR Haryana
 Animal Planet (United States)
+Tunes 6
+Zee Delhi NCR Haryana
 Ultimate TV
-Asharq Discovery
 Animal Planet Latin America HD
-Cartoon Network (Turkiye)
-Cartoon Network (United States)
 Cartoon Network (United States) HD East (1080p)
-Cartoon Network Arabic
+Cartoon Network (United States)
+Cartoon Network (Turkiye)
 Cartoon Network (Japan) HD
-Cartoon Network CEE Czech Republic
+Cartoon Network Arabic
+ZB Music
+Asharq Discovery
 Cartoon Network Latin America South Pacific
+Cartoon Network CEE Czech Republic
+Disney Channel Latin America
 Cartoon Network CEE Ukraine
+Cartoon Network Asia HD
 Cartoon Network Latin America South Atlantic
 Disney Channel Latin America Mexico
-CNBC Bajar
 Disney Channel Latin America Center
-Cartoon Network (Pakistan)
 Disney Channel Latin America North
-Cartoon Network Latin America Brazil
 Disney Jr. Latin America
+Disney Jr. Latin America South
 HMTV (India)
+Cartoon Network (Pakistan)
 Investigation Discovery (Hungary)
+CNBC Bajar
+Investigation Discovery Latin America
+MTV Live
+Mirror Now
 MTV Biggest Pop
 MTV Biggest Pop CA
-Investigation Discovery Latin America
-MTV Biggest Pop LatAm
-Cartoon Network Asia HD
-Mirror Now
-MTV Live
-Investigation Discovery (Sweden)
-MTV Flow Latino
-MTV Spankin' New
-MTV Spankin' New CA
-Investigation Discovery Latin America South
-Disney Jr. Latin America South
-National Geographic (Czech Republic)
-MTV Biggest Pop BR
-National Geographic (Hungary)
-National Geographic (Mexico)
-National Geographic (Denmark)
-MTV Classic CA
-MTV Classic LatAm
-National Geographic Wild (Czech Republic)
-National Geographic (Poland) (576i)
-National Geographic Wild (Hungary)
-FTV (Uzbekistan)
-MTV Flow Latino LatAm
-National Geographic Wild (Poland) (576i)
 MTV Classic BR
-Nickelodeon Pluto TV
+MTV Biggest Pop BR
+MTV Biggest Pop LatAm
+MTV Classic CA
+Investigation Discovery Latin America South
+MTV Spankin' New CA
+National Geographic (Mexico)
+MTV Classic LatAm
+National Geographic (Hungary)
+MTV Flow Latino
+MTV Flow Latino LatAm
+MTV Spankin' New
+National Geographic Latin America
+FTV (Uzbekistan)
+National Geographic (Czech Republic)
+National Geographic Wild (Hungary)
+National Geographic (Poland) (576i)
+National Geographic Wild (Poland) (576i)
+National Geographic Wild (Czech Republic)
 VH1
-Yo! MTV
 Yo! MTV CA
+Yo! MTV
+Nickelodeon Pluto TV
 Cartoon Network Asia Vietnam
-Cartoon Network CEE
 Cartoon Network CEE Bulgary
 Cartoon Network CEE Poland
 National Geographic (Bulgaria)
@@ -817,39 +805,39 @@ National Geographic Wild (Bulgaria)
 TNT Sports (Chile)
 TNT Sports Premium HD
 Aastha UK
-Fast Sports 1
+Aastha International
+Aastha Prime 1
 T Sports
-Anand Wari TV
 Andy Haryana
-Foodxp
+Anand Wari TV
 Fox Sports 2
+Foodxp
 God Stands TV Hindi
 Kalika TV
 Nickelodeon (India)
 Times Now (720p)
-Animal Planet (Russia)
-ZB Cartoon
 Cartoon Network (Italy)
-ZB Music
-Cartoon Network (United States) West (1080p)
+ZB Cartoon
 Cartoon Network Asia Thailand
+Cartoon Network (United States) West (1080p)
 Cartoon Network CEE Germany
-Disney Channel Latin America
-Disney Jr. Latin America North HD
+Cartoon Network Latin America Brazil
 Disney Channel Latin America Panregional HD
+Disney Jr. Latin America North HD
 Investigation Discovery (France)
-Cartoon Network Latin America
-Investigation Discovery (Russia)
 Investigation Discovery (United States) (1080p)
+Cartoon Network Latin America
 Disney Channel Latin America South
-National Geographic (Croatia)
-National Geographic Latin America
+Investigation Discovery (Sweden)
+National Geographic (Denmark)
 National Geographic (United States)
+National Geographic (Croatia)
 National Geographic Wild (Russia) HD
+Cartoon Network CEE
 Cartoon Network Latin America North Atlantic
-FashionTV (India)
 National Geographic (Netherlands) HD
 National Geographic (Russia)
+FashionTV (India)
 Cartoon Network CEE Romania (576i)
 Cartoon Network Western Europe Portugal
 National Geographic (Romania) (576i)
@@ -861,13 +849,13 @@ NON-WORKING CHANNELS
 ABP News
 Bansal News
 Bharat Samachar
-CVR English
+Bharat Samachar 2
+CVR English 2
 First India News
 Good News Today
 Good News Today 2
 Hindi Khabar
 IBC 24
-India Ahead
 India News
 NDTV India
 NDTV Rajasthan
@@ -900,6 +888,7 @@ Goldmines 2
 Goldmines Action
 Goldmines Bollywood
 Goldmines Bollywood 2
+Goldmines Movies
 Manoranjan Grand
 MH One Movies
 Shubh Cinema TV
@@ -908,10 +897,12 @@ Zee South Flix
 B4U Music
 B4U Music 2
 B4U Music 3
+CTV
 Hindi Hits
 Mastiii
 Music India
 Shemaroo Filmi Gaane
+Anjan TV
 Dangal 2
 Dangal 2 2
 Dangal 2 3
@@ -920,6 +911,9 @@ Dangal TV 2
 Hi Dost!
 Manoranjan TV
 Manoranjan TV 2
+Q TV
+Shemaroo TV
+Shemaroo TV 2
 Zee Comedy Nation
 Zee Dil Se
 Zee Horror Nights
@@ -934,7 +928,9 @@ Jan TV
 Jinvani Channel
 Jus Hindi
 Jus One
+LLBN TV South Asia
 Mercy TV
+Network 10
 Peace of Mind TV
 Prarthana Bhawan TV
 Sansad TV 1
@@ -942,6 +938,7 @@ Shubh TV
 Soham TV
 Taaza TV
 Zee Cine Classic
+Aastha HD
 Fox Sports
 PTV Sports
 TNT Sports (Argentina) SD
@@ -949,14 +946,14 @@ Travelxp 4K HDR (2160p)
 Animal Planet Latin America
 Animal Planet
 ET Now (720p)
-Disney Jr. Latin America South HD
 Fashion TV
+Disney Jr. Latin America South HD
 Disney Jr. (Turkiye) (1080p)
-National Geographic Wild (Turkiye) (1080p)
 National Geographic Wild (Romania)
+National Geographic Wild (Turkiye) (1080p)
+NickOnline HD
 National Geographic (Finland) (720p)
 NickOnline Bob Esponja
-NickOnline HD
 CND Film Discovery Channel
 National Geographic Wild (Ukraine)
 Sony Sports Ten 1 HD
