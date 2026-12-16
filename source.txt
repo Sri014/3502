@@ -2,9 +2,9 @@ IPTV PLAYLIST SOURCE REPORT
 ===========================
 
 Source: https://iptv-org.github.io/iptv/index.m3u
-Total Channels: 945
-Working Channels: 823
-Non-Working Channels: 122
+Total Channels: 947
+Working Channels: 833
+Non-Working Channels: 114
 Indian Sony + Star Working: 5
 
 WORKING CHANNELS
@@ -25,8 +25,9 @@ ABP News
 ABP News 2
 ABP News 3
 ABP News 4
-ABP News 6
+ABP News 5
 ABP News 7
+ABP News 8
 ANB News
 ANB News 3
 ANB News 4
@@ -45,7 +46,6 @@ Bansal News 3
 Bharat AtoZ
 Bharat Samachar
 Bharat Samachar 2
-Bharat Samachar 3
 Bharat24
 Bharat24 2
 Bharat24 4
@@ -67,6 +67,7 @@ First India News 2
 Global India
 Good News Today
 Good News Today 2
+Good News Today 3
 GoodNews TV
 GoodNews TV 2
 Har Khabar
@@ -81,7 +82,6 @@ Hornbill TV 2
 Hornbill TV 4
 IBC 24
 IBC 24 3
-IBC 24 4
 IN 24 News
 Ind 24 2
 India Ahead
@@ -125,7 +125,6 @@ Mahua Khabar
 Media9
 Media9 2
 Mirror Now 2
-Mirror Now 3
 Nation News
 Naxatra News Hindi
 NDTV
@@ -152,7 +151,6 @@ NDTV Rajasthan 4
 NDTV Rajasthan 5
 NE News 2
 News 1 India
-News 1 India 3
 News 11
 News 11 3
 News 21
@@ -160,6 +158,7 @@ News 24
 News 24 3
 News 24 4
 News 24 5
+News 24 6
 News 24 MP & Chhattisgarh 2
 News Daily 24
 News Daily 24 3
@@ -204,6 +203,7 @@ Pratham News
 Prime News
 Prime News 2
 Prime News 3
+Prudent Media
 Public First 2
 Pulse 24
 Republic Bharat
@@ -253,8 +253,9 @@ TV7 National 2
 TV9 Bharatvarsh
 TV9 Bharatvarsh 2
 TV9 Bharatvarsh 3
-TV9 Bharatvarsh 5
+TV9 Bharatvarsh 4
 TV9 Bharatvarsh 6
+TV9 Bharatvarsh 7
 TVN News
 UP NOW
 Vande Bharat News
@@ -279,16 +280,14 @@ Zee Uttar Pradesh/Uttarakhand
 All Time Movies 2
 All Time Movies 3
 B4U Bhojpuri
-B4U Bhojpuri 3
+B4U Bhojpuri 2
 B4U Bhojpuri 4
 B4U Bhojpuri 5
+B4U Bhojpuri 6
 B4U Kadak
 B4U Kadak 3
 B4U Kadak 4
-B4U Kadak 5
 B4U Movies
-B4U Movies 3
-B4U Movies 4
 Bhojpuri Cinema
 Bhojpuri Cinema 2
 Bhojpuri Cinema 4
@@ -314,8 +313,9 @@ Indywood TV
 Maha Movie
 Mahua Play
 Manoranjan Grand
-Manoranjan Grand 3
+Manoranjan Grand 2
 Manoranjan Grand 4
+Manoranjan Grand 5
 MBC Bollywood
 MH One Movies 2
 NH BollyFlix
@@ -340,9 +340,10 @@ Zee Cinema
 9XM 3
 9XM 4
 B4U Music
-B4U Music 3
+B4U Music 2
 B4U Music 4
 B4U Music 5
+B4U Music 6
 Balle Balle
 Balle Balle 3
 Balle Balle 4
@@ -369,6 +370,7 @@ NH BollyRaga
 Sangeet Bhojpuri
 Sangeet Bhojpuri 3
 Songdew TV
+Steelbird Music
 YRF Music
 YRF Music 2
 Zoom
@@ -386,13 +388,16 @@ Bollywood Masala
 Colors
 Colors MENA
 Dangal 2
-Dangal 2 3
+Dangal 2 2
 Dangal 2 4
 Dangal 2 5
+Dangal 2 6
 Dangal TV
-Dangal TV 3
+Dangal TV 2
 Dangal TV 4
 Dangal TV 5
+Dangal TV 6
+Dangal TV 7
 E 24
 E 24 3
 Epic Bharat
@@ -400,14 +405,13 @@ Epic Bharat 3
 Epic TV
 Gangaur TV
 Gangaur TV 3
-Gangaur TV 4
 Hi Dost!
 Hi Dost! 3
 Mango
 Manoranjan Prime
 Manoranjan Prime 3
 Manoranjan TV
-Manoranjan TV 3
+Manoranjan TV 2
 Manoranjan TV 4
 MH One Dil Se 2
 MH One Dil Se 3
@@ -447,6 +451,7 @@ Epic Kids
 Green Gold TV
 The Jungle Book
 CNBC Awaaz
+CNBC TV18
 CNBC TV18 Prime HD
 NDTV Profit
 NDTV Profit 2
@@ -490,8 +495,9 @@ DD National 2
 DD National 4
 DD National 5
 DD News
-DD News 3
+DD News 2
 DD News 4
+DD News 5
 DD Rajasthan
 DD Rajasthan 2
 DD Rajasthan 3
@@ -510,11 +516,13 @@ Channel Divya
 Channel Divya 3
 Channel Divya 4
 Channel Divya 5
+Channel Divya 6
 Colors Rishtey Americas
 Dharm Sandesh
 Dharm Sandesh 3
 Dheeran TV
 Disha TV
+Diya TV
 Fateh TV
 Fateh TV 3
 Fateh TV 4
@@ -593,9 +601,9 @@ Shubh TV
 Shubh TV 3
 Sindh TV
 Sony KAL Hindi
-SVBC 4 2
-SVBC 4 3
+SVBC 4
 Taaza TV 2
+Taaza TV 3
 Tehzeeb TV
 Tehzeeb TV 3
 TV BRICS English
@@ -606,196 +614,199 @@ Vii MEDIA
 Vii MEDIA 2
 WeatherSpy
 Goldmines 2
-DD National HD
 DD Sports HD
+DD National HD
+DD News HD
 DD Himachal Pradesh
-First India News
 Goldmines Action
 Epic Bharat
 Epic Music
-India News
+First India News
 INH 24x7
-DD News HD
 K News India
-Khabrain Abhi Tak
+India News
 Maha Movie
 MH One Movies
 Music India
 News 1 India
-News 11
 News Daily 24
+Khabrain Abhi Tak
+News 11
 Peace of Mind TV
 Prarthana Bhawan TV
 Q TV
 Raftaar Media
 DD India
+Mirror Now
 Epic Bhojpuri
 Bharat Samachar
 Willow
-9X Jhakaas
 T Sports 7
-9X Tashan
 Fox Sports 1
-Cricket Gold
-Aastha UK
-Aastha International
-Aastha Bhajan
-Aastha Prime 1
 Fox Sports News
-7S Music
-Aaryaa TV
+Cricket Gold
+9X Jhakaas
+9X Tashan
+Aastha Prime 1
+Aastha Bhajan
+Aastha International
 Aastha HD
 Aadinath TV
 Aastha
+7S Music
 Apna Punjab TV (Canada)
 Ayush TV
 Anmol Cinema
 Anmol Cinema 2
-All Time Movies
 Awakening TV
-Bollywood HD Russia
 Anand TV (India)
 Big Magic
-Bhakti Play
-Bhakti Sagar
+Aaryaa TV
+Bollywood HD Russia
 CVR Health
-DD Haryana
-Dhoom Music
-Dhool TV
-DNN
-Darshan 24
-ETV Music
+Bhakti Sagar
 Bhakti Dhara
+Bhakti Play
+All Time Movies
+Dhool TV
+Darshan 24
+DNN
+ETV Music
+DD Haryana
 GurSikh Sabha TV (720p)
 ETV Life
 ETV Beats
-History TV18 HD (1080p)
 Hyder TV
+Dhoom Music
+History TV18 HD (1080p)
 India News Haryana
 India News Madhya Pradesh/Chhattisgarh
 India News Rajasthan
-Isai Aruvi
-INFAST
-InWonder
-Ishwar Bhakti TV
-Kappa TV
-Janta TV
 India News Uttar Pradesh
-Mh 1 Music
-Mr Bean Animated
+INFAST
+Isai Aruvi
+InWonder
+Kappa TV
+Ishwar Bhakti TV
+Kanshi TV (720p)
+Janta TV
 MTV (India)
 MH One Dil Se
+Mr Bean Animated
 MH One Shraddha
-Kanshi TV (720p)
-MTA7 Asia
-MTA2 Europe
 NDTV Good Times
-NE News
-News 24 MP & Chhattisgarh
+MTA2 Europe
+MTA7 Asia
 TNT Sports (Argentina) SD
 TNT Sports Premium ArgentinaHD
+NE News
+News 24 MP & Chhattisgarh
+News18 Delhi NCR JK
 News18 Punjab/Haryana/Himachal
 Pankh
+News State Punjab Haryana Himachal
 Paras Gold
 Peppers TV
-News18 Delhi NCR JK
-PTC Chakde
-News State Punjab Haryana Himachal
-Public Music
 Northeast Live
-PTC Music
+PTC Chakde
+Public Music
 Qello Concerts by Stingray
+Mh 1 Music
+PTC Music
 Saam TV
-Sana Plus
-Public First
 Samachar Plus 24x7
-Stingray Easy Listening
+Public First
+Sana Plus
 StarPlus
-Stingray Naturescape
-Stingray DJAZZ
+Stingray Easy Listening
 Stingray The Spa
-Star Bharat
 Stingray Today's K-Pop
+Star Bharat
+Stingray DJAZZ
+Stingray Naturescape
 TAG TV (1080p)
+Tabbar Hits
 STV Haryana News
 The Q India
 Tarang Music
-Ultimate TV
 Total TV Haryana
-Utsav Bharat
-Travelxp HD (1080p)
 TV 100 (India)
 TV2 (Malaysia)
-Tabbar Hits
+Trishul Broadcasting Network (720p)
+Utsav Bharat
 Unique TV
 Vision Beats
-Trishul Broadcasting Network (720p)
+Total Bhakti
+Travelxp HD (1080p)
 Utsav Plus
 Zee Action
-Animal Planet (United States)
-Total Bhakti
-Vaanavil TV
-Asharq Discovery
-Cartoon Network (United States)
-Tunes 6
-Cartoon Network (United States) HD East (1080p)
-Cartoon Network (Turkiye)
 Zee Delhi NCR Haryana
+Vaanavil TV
+Animal Planet (United States)
+Tunes 6
+Animal Planet Europe
+Cartoon Network (Turkiye)
+Ultimate TV
+Animal Planet Latin America HD
+Animal Planet (Brazil) HD
+Asharq Discovery
 Cartoon Network (United States) West (1080p)
-ZB Music
 Cartoon Network Arabic
 ZB Cartoon
-Cartoon Network CEE Czech Republic
-Disney Channel Latin America
-Cartoon Network CEE Ukraine
-Cartoon Network MENA
-Cartoon Network Latin America South Atlantic
-CNBC Bajar
-Disney Channel Latin America Mexico
-Cartoon Network (Pakistan)
+ZB Music
+Cartoon Network (United States)
+Cartoon Network Latin America Brazil
 Cartoon Network Latin America South Pacific
+Cartoon Network CEE Czech Republic
+Cartoon Network (United States) HD East (1080p)
+Cartoon Network MENA
+Disney Channel Latin America
+Disney Channel Latin America Mexico
+Cartoon Network Latin America South Atlantic
+Cartoon Network CEE Ukraine
 Disney Channel Latin America North
 Disney Channel Latin America Center
-Cartoon Network Latin America Brazil
-Disney Jr. Latin America North HD
-Investigation Discovery (Brazil)
-Investigation Discovery (Hungary)
-Animal Planet Latin America HD
-HMTV (India)
-Investigation Discovery (United States) (1080p)
-Investigation Discovery Europe
 Disney Jr. Latin America
 Disney Jr. Latin America South
-MTV Classic BR
-MTV Biggest Pop BR
-MTV Classic CA
-MTV Biggest Pop CA
-MTV Biggest Pop LatAm
+Disney Jr. Latin America North HD
+Investigation Discovery (Brazil)
+HMTV (India)
+Cartoon Network (Pakistan)
+Investigation Discovery (Hungary)
+Investigation Discovery (United States) (1080p)
+Investigation Discovery Europe
+CNBC Bajar
 Investigation Discovery Latin America
 MTV Biggest Pop
+MTV Biggest Pop BR
+MTV Biggest Pop LatAm
+MTV Classic CA
 MTV Live
 MTV Classic LatAm
+MTV Biggest Pop CA
+MTV Classic BR
 MTV Flow Latino LatAm
 MTV Flow Latino
 National Geographic (Mexico)
-Cartoon Network Asia HD
-MTV Spankin' New
 MTV Spankin' New CA
 National Geographic (Hungary)
+MTV Spankin' New
 National Geographic Latin America
-National Geographic Middle East
 National Geographic (United States)
+National Geographic Middle East
+Cartoon Network Asia HD
 National Geographic (Czech Republic)
 National Geographic Wild (Hungary)
-Mirror Now
 National Geographic (Romania) HD (1080i)
-National Geographic Wild (Czech Republic)
 Investigation Discovery Latin America South
+National Geographic Wild (Czech Republic)
 National Geographic Wild Middle East
 Nickelodeon Pluto TV
 VH1
 Yo! MTV
 Yo! MTV CA
+National Geographic (Romania) (576i)
+National Geographic Wild (Romania) HD (1080i)
 Cartoon Network Asia Vietnam
 Cartoon Network CEE Bulgary
 National Geographic (Bulgaria)
@@ -803,6 +814,7 @@ National Geographic Wild (Bulgaria)
 TNT Sports (Chile)
 Fox Sports HD
 TNT Sports Premium HD
+Aastha UK
 T Sports
 Anand Wari TV
 Andy Haryana
@@ -814,11 +826,11 @@ Cartoon Network (Italy)
 Cartoon Network Asia Thailand
 Cartoon Network CEE Germany
 Disney Channel Latin America Panregional HD
-Investigation Discovery (France)
 FashionTV (India)
-Investigation Discovery (Sweden)
-Disney Channel Latin America South
 Cartoon Network Latin America
+Disney Channel Latin America South
+Investigation Discovery (France)
+Investigation Discovery (Sweden)
 National Geographic (Croatia)
 National Geographic Wild (Russia) HD
 Cartoon Network (Japan) HD
@@ -829,35 +841,34 @@ National Geographic (Poland) (576i)
 National Geographic (Russia)
 National Geographic Wild (Poland) (576i)
 Cartoon Network Western Europe Portugal
-National Geographic (Romania) (576i)
-National Geographic Wild (Romania) HD (1080i)
 Cricket Gold
 
 NON-WORKING CHANNELS
 --------------------
 Aaj Tak
-ABP News
 Bansal News
 Bansal News 2
 Bharat Samachar
+Bharat Samachar 2
 BSTV
 CVR English
 First India News
 Good News Today
-Good News Today 2
 Hindi Khabar
 HNN 24x7
 IBC 24
+IBC 24 2
 India News
 India Today
 K News India
+Mirror Now
 NDTV India
 NDTV Rajasthan
 News 1 India
+News 1 India 2
 News 11
 News 24
 News 24 2
-News 24 3
 News Hour
 News Nation
 News State UP & UK
@@ -866,40 +877,35 @@ Non Stop Bharat
 Only Bharat
 Pratham News
 Prime News
-Prudent Media
 Sadhna Plus News
 Sahana News
 Shubhsandesh TV
 Swadesh News
 Times Now Navbharat 2
-TV9 Bharatvarsh
 Vistaar News
 WION
 Zee Bharat 2
 Zee News
 Zee Uttar Pradesh/Uttarakhand
 B4U Bhojpuri
-B4U Bhojpuri 2
+B4U Kadak
+B4U Movies
+B4U Movies 2
 Goldmines 2
 Goldmines Action
 Goldmines Bollywood
 Goldmines Bollywood 2
-Manoranjan Grand
 MH One Movies
 Shubh Cinema TV
 Zee South Flix
 9X Jalwa
 B4U Music
-B4U Music 2
 Hindi Hits
 Mastiii
 Music India
 Shemaroo Filmi Gaane
-Steelbird Music
 Dangal 2
-Dangal 2 2
-Dangal TV
-Dangal TV 2
+Gangaur TV
 Hi Dost!
 Manoranjan TV
 Manoranjan TV 2
@@ -910,13 +916,9 @@ Zee Horror Nights
 Food Food
 Food Food 2
 Shin-chan
-CNBC TV18
 ET Now Swadesh
 Republic Business
-DD News
 DD Sports
-Channel Divya
-Diya TV
 Jan TV
 Jinvani Channel
 Jus Hindi
@@ -928,8 +930,8 @@ Prarthana Bhawan TV
 Sansad TV 1
 Shubh TV
 Soham TV
+SVBC 4 2
 Taaza TV
-Taaza TV 2
 Zee Cine Classic
 TNT Sports (Argentina)
 Fox Sports
@@ -940,11 +942,11 @@ ET Now (720p)
 Fashion TV
 Disney Jr. (Turkiye) (1080p)
 Disney Jr. Latin America South HD
-National Geographic Wild (Turkiye) (1080p)
 National Geographic Wild (Romania)
-National Geographic (Finland) (720p)
+National Geographic Wild (Turkiye) (1080p)
 NickOnline HD
 NickOnline Bob Esponja (720p)
+National Geographic (Finland) (720p)
 CND Film Discovery Channel
 National Geographic Wild (Ukraine)
 Sony Sports Ten 1 HD
